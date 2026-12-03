@@ -4,7 +4,7 @@ import statistics
 from model import AgeGenderCNN
 
 model = AgeGenderCNN()
-model.load_state_dict(torch.load("age_gender_model_30epoch.pth", map_location="cpu"))
+model.load_state_dict(torch.load("age_ge nder_model_30epoch.pth", map_location="cpu"))
 model.eval()
 
 face_detector = cv2.CascadeClassifier(
